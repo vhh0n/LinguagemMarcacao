@@ -1,3 +1,67 @@
 /* Seletor Universal*/
 *{
-    margin= 0} 
+    /* zera a margem do documento */
+    margin: 0;
+    /* gera um espaçamento interno */
+    padding: 0;
+}
+
+/* seletor de tipo, aplica o css em uma tag */
+h5{
+    /* O atributo importante prioriza o elemento emr relação a outrp */
+    color: blueviolet;
+}
+
+/* seltor de classe */
+.titulo{
+    background-color: chocolate;
+    color: aqua;
+    /* aplica margem em todas as laterais */
+    /* margin: 10px; */
+    /* margin: 20px */
+     /* margin: 0 20px; */
+    /* aplica espaçamento superior e inferior */
+    /* e aplico tambem nas laterais esquerda e direita */
+    margin: 0 10px 0 0;
+    /* aplicando espaçamento interno */
+    /* padding: 10px; */
+    padding: 10px;
+}
+
+p{
+    background-color: brown;
+}
+.imagem{
+    /* aplicando tamanho em largura */
+    width: 100px;
+    /* aplicando em altura */
+    width: 200px;
+}
+
+.formulario{
+    background-color: darkgray;
+    width: 400px;
+    margin: 0 auto;
+    /* centraliza e alinha o conteudo interno*/
+    text-align: center;
+}
+
+.input-nome{
+    /* remover bordas */
+    border: none;
+    /* Aplica curvatura no canto das bordas */
+    border-radius: 2px;
+    margin-left: 10px;
+    /* definir opacidade no campo de texto */
+    opacity: 70%
+}
+.botao{
+    background-color: aquamarine;
+    border: none;
+    border-radius: 5px;
+    padding: 5x;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: larger;
+    /* abrigando sombra texto posicao x, y blur */
+    text-shadow: 5px 2px 5px rgba(212, 14, 57, 0.9);
+}
