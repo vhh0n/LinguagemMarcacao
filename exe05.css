@@ -66,4 +66,21 @@ p{
     font-size: larger;
     /* abrigando sombra texto posicao x, y blur */
     text-shadow: 5px 2px 5px rgba(212, 14, 57, 0.9);
+    margin-left: 50px;
+}
+
+.checar{
+    width: 20px;
+    height: 20px;
+    margin-left: 5px;
+    /* Modifica o tipo do cursor */
+    cursor: pointer;
+    /* limpar configurações */
+    appearance: none;
+    background-color: aliceblue;
+    border: 2px dashed blue;
+    border-radius: 5px;
+}
+.checar:checked{
+    background-color: blue;
 }
