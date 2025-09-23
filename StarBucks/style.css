@@ -1,0 +1,98 @@
+:root{
+    --cor-preto-starbucks: #000000;
+    --cor-preto-texto: #000000;
+        --cor-branco-texto: #ffffff;
+    --cor--preto-borda: #000000;
+    --cor-fundo: #f7f7f7;
+}
+/* zerando propriedades do documento */
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    /* aplica todo o documento fonte, cor e cor de fundo */
+    font-family:'Poppins', sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-cinza-texto);
+}
+.cabecalho{
+    background-color: #fff;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--cor--cinza-borda);
+}
+.logo{
+    height: 10vh;
+}
+.container{
+    /* Propriedades define a largura maxima que pode atingir */
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navegacao{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.item{
+    /* remoção tag a */
+    text-decoration: none;
+    color: var(--cor-cinza-texto);
+    /* aplicando negrito */
+    font-weight: 600;
+    padding: 8px 0;
+    border-bottom: 3px solid transparent;
+}
+.item:focus,
+.item::after{
+    color: var(--cor-verde-starbucks);
+    border-bottom-color: var(--cor-verde-starbucks) ;
+}
+
+.buscar{
+    padding: 10px;
+    border: 1px solid var(--cor--cinza-borda);
+    border-radius: 8px;
+    width: 10rem;
+}
+.localizacao{
+    display:flex;
+    align-items: center;
+    font-weight: 600;
+}
+
+.texto-local{
+    border: none;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.acao{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.criar-conta{
+    text-decoration: none;
+    color: var(--cor-verde-starbucks);
+    font-weight: 600;
+}
+.botao-entrar{
+    background-color: var(--cor-preto-starbucks);
+    color: var(--cor-branco-texto);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.propaganda{
+    height:112vh;
+}
