@@ -93,6 +93,63 @@ body{
     cursor: pointer;
 }
 
-.propaganda{
-    height:112vh;
+.propaganda-imagem{
+    width: 100%;
+    height: 90vh;
+background-image: url(../../IMG/Starbucks.jpg);
+background-size: cover;
+background-repeat: no-repeat;
 }
+
+.titulo-propaganda{
+    color: var(--cor-branco-texto);
+    font-size: 2rem;
+    font-weight: 700;
+}
+.subtitulo-propaganda{
+    background-color: yellowgreen;
+    margin-top: 2vh;    
+    height: 5vh;
+    color: var(--cor-branco-texto);
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 500;
+    padding-top: 2vh;
+}
+.texto-propaganda{
+    background-color: yellowgreen;
+    align-items:flex-start;
+    font-size: 1.2rem;
+    margin-top: 2vh;
+    text-align: center;
+    color: var(--cor-preto-texto);
+}
+.botao-propaganda{
+    background-color: var(--cor-preto-starbucks);
+    color: var(--cor-branco-texto);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 2vh;
+}
+.propaganda-conteudo{
+    background-color: yellowgreen;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+    text-align: center;
+}
+.propaganda-imagem2{
+    width: 50%;
+    height: 80vh;}
+
+.estilo-texto{
+    width: 40%;
+    text-align: left;
+    margin-left: 5%;
+    color: var(--cor-preto-texto);
+}
+
