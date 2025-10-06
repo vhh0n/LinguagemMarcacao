@@ -28,8 +28,8 @@ body{
 }
 .container{
     /* Propriedades define a largura maxima que pode atingir */
-    max-width: 1200px;
-    padding: 0 20px;
+    max-width: 1500px;
+    padding: 0 60px;
     display: flex;
     justify-content: space-between;
 }
@@ -93,9 +93,11 @@ body{
 
 .card-produtos{
     display: flex;
+    justify-content: space-around;
     width: 7vw;  
     text-align: center;
     transition: transform 0.2s ease;
+    gap: 150px;
 }
 .card-produtos:hover{
     transform: translateY(-5px);
@@ -112,3 +114,115 @@ body{
   display: flex;
   flex-wrap: wrap;
 }
+
+.imagem-principal{
+    width: 7vw;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    gap: 10px;
+}
+.title{
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+    gap: 10px;
+}
+.ver-mais{
+    text-decoration: none;
+    color: var(--cor-vermelho-ifood);
+    font-weight: 600;
+}
+.famosos{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    margin-bottom: 30px;
+}
+.card-famosos{
+    display: flex;
+    justify-content: space-around;
+    width: 7vw;  
+    text-align: center;
+    transition: transform 0.2s ease;
+    gap: 150px
+}
+.card-famosos:hover{
+    transform: translateY(-5px);
+}
+.imagem-famosos{
+    width: 6vw;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+.lojas{
+display: flex;
+padding: 50px;
+gap: 300px;
+flex-wrap: wrap;
+}
+
+.promocoes {
+    padding: 2rem;
+    background-color: #f8f8f8;
+}
+
+.promocoes .title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.promocoes .ver-mais {
+    display: inline-block;
+    margin-bottom: 2rem;
+    color: #007BFF;
+    text-decoration: none;
+}
+
+.card-promocoes {
+    display: inline-block;
+    width: 220px;
+    margin: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    background-color: #fff;
+}
+
+.card-promocoes img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.nome-promocoes {
+    padding: 0.5rem;
+    font-size: 1rem;
+    color: #333;
+}
+
+.rodape-principal{
+    background-color: #575757;
+    color: #fff;
+    padding: 70px ;
+    display: flex;
+    justify-content: space-between;
+}
+
+.rodape-principal .container{
+    display: flex;
+    gap: 70px;
+margin-left: 140px;
+}
+
+.coluna-rodape{
+    display: flex;
+    flex-direction: column;
+}
+.coluna-rodape {flex: 1;}
+.coluna-rodape h3{margin-bottom: 20px;}
+.coluna-rodape ul{list-style: none;}
+.coluna-rodape ul li{margin-bottom: 10px;}
+.coluna-rodape a {text-decoration: none; color: #e2e2e2; transition: color 0.2s ease;}
+.coluna-rodape a:hover{color: var(--cor-vermelho-ifood);}
+.icones-socias a{margin-right: 15px; font-size: 20px;}
