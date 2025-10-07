@@ -34,8 +34,54 @@
                 </div>
             </div>
             <div class="acao">
-                <a href="#" class="criar-conta">Criar Conta</a>
+                <a href="#modal-cadastro" class="criar-conta">Criar Conta</a>
                 <button class="botao-entrar">Entrar</button>
+            </div>
+        </div>
+
+        <!-- Modal Criar Conta -->
+        <div id="modal-cadastro" class="modal-container">
+            <div class="modal-box">
+                <div class="modal-cabecalho">
+                    <!--Cabeçalho -->
+                    <h2>Criar sua conta</h2>
+                    <a href="" class="fechar">&times;</a>
+                </div>
+                <form action="" class="formulario">
+                    <!-- Corpo -->
+                    <div class="grupo-form">
+                    <label for="">Nome Completo</label>
+                    <input type="text" placeholder="Nome Completo">
+                    </div>
+
+                    <div class="grupo-form">
+                    <label for="">E-mail</label>
+                    <input type="email" placeholder="victorhtaavares@gmail.com" required>
+                    </div>
+
+                    <div class="grupo-form">
+                    <label for="">Celular</label>
+                    <input id= "Celular" type="tel" placeholder="Celular">
+                    </div>
+
+                    <div class="grupo-form">
+                    <label for="">Senha</label>
+                    <input id="Senha" type="password" placeholder="Senha">
+                    </div>
+
+                    <div class="grupo-form">
+                    <label for="">Confirmar Senha</label>
+                    <input id="Confirmar Senha" type="password" placeholder="Confirmar Senha">
+                    </div>
+
+                    <button type="submit">Criar Conta</button>
+
+                </form>
+                <div class="modal-rodape">
+                    <!-- Rodapé -->
+                    <p>Já tem uma conta? <a href="#">Entrar</a></p>
+
+                </div>
             </div>
         </div>
     </header>

@@ -3,28 +3,82 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tela Inicial</title>
+    <title>Adidas - Sua Moda</title>
     <link rel="stylesheet" href="../Adidas/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
 <body>
+    <!-- TAG semantica para criar o cabeçalho -->
     <header class="cabecalho">
         <div class="container">
             <img src="../../IMG/adidas-logo.png" alt="" class="logo">
             <nav class="navegacao">
                 <a href="#" class="item">Masculino</a>
                 <a href="#" class="item">Feminino</a>
-                <a href="#" class="item">Infantil</a>
+                <a href="#" class="item">Criança</a>
                 <a href="#" class="item">Lançamentos</a>
-                <a href="#" class="item">Originals</a>
+                <a href="#" class="item">Outlet</a>
             </nav>
             <div>
-                <input type="text" placeholder="Buscar produtos, marcas e muito mais..." class="buscar">
+                <input type="text" placeholder="Buscar" class="buscar">
             </div>
             <div class="acao">
                 <a href="#" class="criar-conta">Criar Conta</a>
                 <button class="botao-entrar">Entrar</button>
             </div>
         </div>
+    </header>
+    <!-- TAG semantica para criar o conteudo principal -->
+    <main class="conteudo-principal">
+        <section class="destaque">
+            <div class="container">
+                <h1 class="titulo-principal">Adidas</h1>
+                <p class="descricao">A Adidas é uma empresa multinacional alemã que projeta e fabrica calçados, roupas e acessórios esportivos. Fundada em 1949 por Adolf Dassler, a marca é reconhecida mundialmente por sua qualidade, inovação e estilo. Com um compromisso com a sustentabilidade e a inclusão, a Adidas continua a ser uma das marcas mais influentes no mundo do esporte e da moda.</p>
+                <a href="#" class="botao-comprar">Comprar Agora</a>
+            </div>
+        </section>
+
+        <section class="produtos">
+            <div class="container">
+                <h2 class="titulo-secao">Produtos em Destaque</h2>
+                <div class="lista-produtos">
+                    <div class="produto">
+                        <img src="../../IMG/Tenis_Megaride_O1_Cinza_JP8120_01_00_standard.avif" alt="Tênis Adidas 1" class="imagem-produto">
+                        <h3 class="nome-produto">Sneacker Megaride 01</h3>
+                        <p class="preco-produto">R$ 1199,99</p>
+                        <a href="#" class="botao-comprar">Comprar</a>
+                    </div>
+                    <div class="produto">
+                        <img src="../../IMG/332022151459524.webp" alt="Tênis Adidas 2" class="imagem-produto">
+                        <h3 class="nome-produto">Sneacker Bad Bunny x Adidas Response CL White</h3>
+                        <p class="preco-produto">R$ 999,99</p>
+                        <a href="#" class="botao-comprar">Comprar</a>
+                    </div>
+                    <div class="produto">
+                        <img src="../../IMG/Tenis_Superstar_II_Branco_JI0124_01_standard.avif" alt="Tênis Adidas 3" class="imagem-produto">
+                        <h3 class="nome-produto">Sneacker Superstar II</h3>
+                        <p class="preco-produto">R$ 599,99</p>
+                        <a href="#" class="botao-comprar">Comprar</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- TAG semantica para criar o rodapé -->
+    <footer class="rodape">
+        <div class="container">
+            <p>&copy; 2024 Adidas. Todos os direitos reservados.</p>
+            <nav class="navegacao-rodape">
+                <a href="#" class="item-rodape">Sobre Nós</a>
+                <a href="#" class="item-rodape">Contato</a>
+                <a href="#" class="item-rodape">Política de Privacidade</a>
+                <a href="#" class="item-rodape">Termos de Serviço</a>
+            </nav>
+        </div>  
+    </footer>
 </body>
+</html>
 </html>

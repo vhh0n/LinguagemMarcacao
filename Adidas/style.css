@@ -1,0 +1,271 @@
+ :root{
+    --cor-preto-adidas: #000000;
+    --cor-cinza-texto: #575757;
+    --cor--cinza-borda: #e2e2e2;
+    --cor-fundo: #f7f7f7;
+    --cor-branco-adidas: #ffffff;
+ }
+/* zerando propriedades do documento */
+*{
+    margin: 0;
+    padding: 0;
+}   
+body{
+    /* aplica todo o documento fonte, cor e cor de fundo */
+    font-family:'Poppins', sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-cinza-texto);
+}
+.cabecalho{
+    background-color: var(--cor-branco-adidas);
+    padding: 15px 0;
+    border-bottom: 1px solid var(--cor--cinza-borda);
+    justify-content: space-between;
+    align-items: center;
+    position:sticky;
+    top: 0px;
+    z-index: 100;
+
+}
+.logo{
+    height: 5vh;
+}
+.container{
+    /* Propriedades define a largura maxima que pode atingir */
+    max-width: 1500px;
+    padding: 0 60px;
+    display: flex;
+    justify-content: space-between;
+}
+.navegacao{
+    display: flex;
+    gap: 20px;
+}
+.item{
+    /* remoção tag a */
+    text-decoration: none;
+    color: var(--cor-cinza-texto);
+    /* aplicando negrito */
+    font-weight: 600;
+    padding: 8px 0;
+    border-bottom: 3px solid transparent;
+}
+.item:focus,
+.item::after{
+    color: var(--cor-preto-adidas);
+    border-bottom-color: var(--cor-preto-adidas) ;
+}
+.buscar{
+    border: 1px solid var(--cor--cinza-borda);
+    border-radius: 8px;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.buscar input{
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    background-color: transparent;
+    width: 10rem;
+}
+.buscar img{
+    width: 1.5rem;
+    height: 1.5rem;
+}
+.localizacao{
+    display:flex;
+    align-items: center;
+    font-weight: 600;
+}   
+.texto-local{
+    border: none;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-left: 8px;
+}
+.acao{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+.criar-conta{
+    text-decoration: none;
+    color: var(--cor-preto-adidas);
+    font-weight: 600;
+}
+.botao-entrar{
+    background-color: var(--cor-preto-adidas);
+    color: var(--cor-fundo);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.card-produtos{
+    background-color: var(--cor-branco-adidas);
+    border-radius: 8px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.card-produtos:hover{
+    transform: translateY(-5px);
+}
+.card-produtos img {
+    width: 7vw;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+.card-produtos h3{
+    color: var(--cor-preto-adidas);
+    font-weight: 600;
+}
+.card-produtos p{
+    font-size: 0.9rem;
+    color: var(--cor-cinza-texto);
+}
+.card-produtos span{
+    font-weight: 600;
+    color: var(--cor-preto-adidas);
+}
+/* Estilização do modal */
+.modal-container{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.modal-container:target{
+    visibility: visible;
+    opacity: 1;
+}
+.modal-box{
+    background-color: var(--cor-branco-adidas);
+    padding: 20px;
+    border-radius: 8px;
+    width: 400px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.modal-cabecalho{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.modal-cabecalho h2{
+    font-size: 1.5rem;
+    color: var(--cor-preto-adidas);
+}
+.modal-cabecalho .fechar{
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: var(--cor-cinza-texto);
+    font-weight: 600;
+}
+.modal-cabecalho .fechar:hover{
+    color: var(--cor-preto-adidas);
+}
+.formulario{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.formulario .grupo-form{
+    display: flex;
+    flex-direction: column;
+}
+.formulario label{
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+.formulario input{
+    padding: 10px;
+    border: 1px solid var(--cor--cinza-borda);
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+}
+.formulario input:focus{
+    border-color: var(--cor-preto-adidas);
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.1);
+}
+.formulario button{
+    background-color: var(--cor-preto-adidas);
+    color: var(--cor-fundo);
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+.formulario button:hover{
+    background-color: #333333;
+}
+.modal-rodape{
+    margin-top: 15px;
+    text-align: center;
+}
+.modal-rodape p{
+    font-size: 0.9rem;
+}
+.modal-rodape a{
+    text-decoration: none;
+    color: var(--cor-preto-adidas);
+    font-weight: 600;
+}
+.modal-rodape a:hover{
+    text-decoration: underline;
+}
+.formulario .botao-criar{
+    background-color: var(--cor-preto-adidas);
+    color: var(--cor-fundo);
+    border-radius: 8px;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    padding: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+.formulario .grupo-form label {
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+}
+.formulario .grupo-form input {
+    font-size: 0.9rem;
+    padding: 10px;
+}
+.formulario .grupo-form input::placeholder {
+    color: var(--cor--cinza-borda);
+}
+.formulario button {
+    font-size: 1rem;
+    padding: 10px;
+}
+.formulario button:hover {
+    background-color: #333333;
+}
+.formulario .botao-criar:hover {
+    background-color: #333333;
+}
+
